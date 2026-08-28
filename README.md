@@ -1,79 +1,249 @@
-# Student Result Automation – v6
+Student Result Automation – Python & Excel
 
-A Python + Excel automation project for validating student marks,
-calculating results, and generating a professional Excel report.
+A practical Python automation project for validating student marks, calculating results, and generating a professional Excel report.
 
-## Features
+Features
 
-- Excel file picker – no hard-coded input filename
-- Output file picker
-- Exact header validation
-- Tamil and English Unicode name support
-- Name validation
-- Marks validation: integer and 0–100
-- Blank cell and blank row detection
-- Multiple validation errors per row
-- Total and Average calculation
-- PASS / FAIL calculation
-- Grade calculation
-- Professional Excel formatting
-- Student Report
-- Error Report
-- Execution Summary
-- Exception handling
+Input Excel file picker
 
-## Required Excel Headers
+Output file picker
+
+Exact header validation
+
+English and Tamil Unicode student names
+
+Name validation
+
+Marks validation: integer and 0–100
+
+Blank cell and blank row detection
+
+Multiple errors per record
+
+Total, Average and Grade calculation
+
+PASS / FAIL calculation
+
+Student Report
+
+Error Report
+
+Execution Summary
+
+Professional Excel formatting
+
+Exception handling
+
+Input Format
 
 The first row must contain exactly:
 
 Name | Tamil | English | Maths
 
-## Installation
+Example:
 
-Install Python 3.10+.
+Name
 
-Then open Command Prompt in this folder and run:
+Tamil
 
-    pip install -r requirements.txt
+English
 
-## Run
+Maths
 
-    python student_result_v6.py
+Arun
 
-A file picker opens. Select the input Excel file.
+80
 
-Then choose where to save the generated report.
+85
 
-## Output
+90
 
-The generated workbook contains three sheets:
+Priya
 
-1. Student Report
-2. Error Report
-3. Execution Summary
+95
 
-## Portfolio Description
+90
 
-Student Result Automation is a practical Python automation project
-that validates Excel student records, identifies invalid data,
-calculates totals/averages/grades, and produces a structured
-three-sheet Excel report.
+92
 
-## Testing Completed
+குமார்
+
+75
+
+80
+
+85
+
+Output
+
+The generated workbook contains:
+
+Student Report
+
+Name, Tamil, English, Maths, Total, Average, Grade and Result.
+
+Error Report
+
+Excel Row, Name, Error Details and Status.
+
+Execution Summary
+
+Total Input Records, Valid Students, Invalid Records, Blank Rows, Passed and Failed.
+
+Validation
+
+The program detects:
+
+Blank Name / Tamil / English / Maths
+
+Marks below 0
+
+Marks above 100
+
+Decimal or non-integer marks
+
+Text marks
+
+Numbers or symbols in names
+
+Multiple errors in one row
+
+Completely blank rows
+
+Incorrect, missing, extra or duplicate headers
+
+Result Rules
+
+A student passes when all three subjects are at least 35.
+
+Average
+
+Grade
+
+90 and above
+
+A
+
+75–89.99
+
+B
+
+60–74.99
+
+C
+
+50–59.99
+
+D
+
+Below 50
+
+E
+
+Technologies
+
+Python
+
+OpenPyXL
+
+Tkinter
+
+Microsoft Excel (.xlsx)
+
+Installation
+
+Install Python 3.10 or later.
+
+pip install -r requirements.txt
+
+Run
+
+python student_result_v6.py
+
+The application opens a file picker, validates the selected Excel file, processes the records, and generates the report.
+
+Testing
 
 The project has been tested with:
 
-- Header validation
-- Missing/extra/duplicate headers
-- Tamil Unicode names
-- Invalid names
-- Blank cells
-- Invalid marks
-- Boundary marks 0, 35, 100
-- Marks -1 and 101
-- Non-integer marks
-- Multiple errors in one row
-- Blank rows
-- 30-record integration test
-- 1,000-record stress test
-- Real-world edge cases
+Header validation
+
+Tamil Unicode names
+
+Invalid names
+
+Blank cells and rows
+
+Boundary marks 0, 34, 35 and 100
+
+Marks -1 and 101
+
+Decimal/text marks
+
+Multiple errors
+
+30-record integration test
+
+1,000-record stress test
+
+Real-world edge cases
+
+Stress Test Result
+
+Total Input Records: 1000
+Valid Students: 850
+Invalid Records: 100
+Blank Rows: 50
+Passed: 241
+Failed: 609
+
+Project Structure
+
+student-result-automation/
+├── student_result_v6.py
+├── sample_students.xlsx
+├── sample_student_report.xlsx
+├── README.md
+└── requirements.txt
+
+Portfolio Skills Demonstrated
+
+Python programming
+
+Excel automation
+
+Data validation
+
+Error handling
+
+File processing
+
+Report generation
+
+Unicode data handling
+
+Testing and debugging
+
+Client-oriented automation
+
+Future Improvements
+
+GUI dashboard
+
+Subject-wise statistics
+
+Class rank calculation
+
+PDF report generation
+
+Charts and dashboards
+
+Automatic email delivery
+
+Standalone .exe application
+
+Author
+
+Elango C
+
+Python & Excel Automation Project
